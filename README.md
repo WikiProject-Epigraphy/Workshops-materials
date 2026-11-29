@@ -7,11 +7,11 @@
 6. Match them to the items in Wikidata ([Rome Q220](https://www.wikidata.org/wiki/Q220), [marble Q40861](https://www.wikidata.org/wiki/Q40861), time and strings datatypes)
 7. Add references to the information you retrieved
 8. At the end of the session, we will explore the power of LOD in Wikidata. Choose one of the following activities:
-- **a) Explore Wikidata qualifiers: add new qualifiers to provide more detailed and granular information.
-- **b) Showcase your scholarship: add references (digital or analogue) to support the information in your item.
-- **c) Expand the breadth of your knowledge by:
-  - **c1)** adding multilingual labels;
-  - **c2)** creating new items related to your inscription and linking them to it.
+- **a) Explore Wikidata qualifiers: add new qualifiers to provide more detailed and granular information.**
+- **b) Showcase your scholarship: add references (digital or analogue) to support the information in your item.**
+- **c) Expand the breadth of your knowledge by:**
+  - **c1)** adding multilingual labels;**
+  - **c2)** creating new items related to your inscription and linking them to it.**
 
 
 # Useful links:
