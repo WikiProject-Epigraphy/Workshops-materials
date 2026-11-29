@@ -10,8 +10,8 @@
 - a) Explore Wikidata qualifiers: add new qualifiers to provide more detailed and granular information.
 - b) Showcase your scholarship: add references (digital or analogue) to support the information in your item.
 - c) Expand the breadth of your knowledge by:
-  - c1)** adding multilingual labels;
-  - c2)** creating new items related to your inscription and linking them to it.
+  - c1) adding multilingual labels;
+  - c2) creating new items related to your inscription and linking them to it.
 
 
 # Useful links:
