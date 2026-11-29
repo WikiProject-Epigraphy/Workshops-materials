@@ -2,7 +2,7 @@
 1. Choose one inscription from the folder of the workshop you are attending
 2. [Create a new item](https://www.wikidata.org/wiki/Special:NewItem) and assign a label
 3. Write down the main metadata (findspot, material, date...)
-4. Match them to the properties in Wikidata ([location of discovery P198](https://www.wikidata.org/wiki/Property:P189), [made from material P186](https://www.wikidata.org/wiki/Property:186), [inception P571](https://www.wikidata.org/wiki/Property:P571)...)
+4. Match them to the properties in Wikidata ([location of discovery P198](https://www.wikidata.org/wiki/Property:P189), [made from material P186](https://www.wikidata.org/wiki/Property:P186), [inception P571](https://www.wikidata.org/wiki/Property:P571)...)
 5. Write down the main values (Rome, marble, "500 AD", "inventory number 2"...)
 6. Match them to the items in Wikidata ([Rome Q220](https://www.wikidata.org/wiki/Q220), [marble Q40861](https://www.wikidata.org/wiki/Q40861), time and strings datatypes)
 7. Add references to the information you retrieved
